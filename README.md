@@ -205,9 +205,9 @@ More on [Medium](https://medium.com/@muhaiminmukammel818) and [dev.to](https://d
 ##  GitHub Stats
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Muhaimin-Mukammel&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats"/>
-  <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=Muhaimin-Mukammel&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muhaimin-Mukammel&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=Muhaimin-Mukammel&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats"/>
+  <img height="180" src="https://streak-stats.demolab.com/?user=Muhaimin-Mukammel&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Muhaimin-Mukammel&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
 </p>
 
 ---
